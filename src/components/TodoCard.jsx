@@ -7,7 +7,7 @@ export function TodoCard(){
         setCount(count++);
     }
     return <>
-       <h1>Total Task:{count}</h1>
+       <h1>Task:{count}</h1>
        <button value='AddTask' onClick={handeSubmit}>AddTask</button>
     </>
 }
